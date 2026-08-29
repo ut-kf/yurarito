@@ -61,7 +61,7 @@ const inns = [
     area: "関東",
     price: 18000,
     rating: 4.8,
-    img: "../assets/images/plan1.jpg",
+    img: "./assets/images/plan1.jpg",
     tags: ["地元食材", "和食"],
     desc: "地元食材を使った料理と、落ち着いた和の空間でゆったりと過ごせます。"
   },
@@ -71,7 +71,7 @@ const inns = [
     area: "中部",
     price: 19500,
     rating: 4.9,
-    img: "../assets/images/plan2.jpg",
+    img: "./assets/images/plan2.jpg",
     tags: ["四季の景色", "眺望"],
     desc: "朝夕で表情を変える眺望が、窓いっぱいに広がる景色としてご覧いただけます。"
   },
@@ -81,7 +81,7 @@ const inns = [
     area: "東北",
     price: 22000,
     rating: 4.7,
-    img: "../assets/images/plan3.jpg",
+    img: "./assets/images/plan3.jpg",
     tags: ["露天風呂", "絶景"],
     desc: "山々を望む露天風呂で、心ほどけるひとときを楽しめます。"
   }
