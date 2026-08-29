@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>宿一覧 | 湯らりと</title>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="../css/output.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="font-serif bg-white text-gray-900">
+  <header class="fixed top-0 left-0 w-full z-50 bg-white/80 backdrop-blur">
+    <nav class="max-w-5xl mx-auto flex items-center justify-between px-6 py-4">
+      <!-- ロゴ -->
+      <a href="./index.html" class="btn text-2xl font-bold tracking-wide whitespace-nowrap">湯らりと</a>
+      <!-- ハンバーガー -->
+      <button id="menuBtn" class="md:hidden text-3xl">
+        ☰
+      </button>
+      <!-- メニュー -->
+      <div class="hidden md:flex gap-3 text-base whitespace-nowrap">
+        <a href="./stay.html" class="btn hover:text-ppBrown">宿一覧</a>
+        <a href="./about.html" class="btn hover:text-ppBrown">サイトについて</a>
+      </div>
+    </nav>
+    <!-- スマホメニュー -->
+    <div id="menu" class="hidden md:hidden flex flex-col bg-white px-6 py-4 border-t">
+      <a href="./stay.html" class="py-2 text-lg">宿一覧</a>
+      <a href="./about.html" class="py-2 text-lg">サイトについて</a>
+    </div>
+  </header>
+
+  <main class="pt-32 max-w-6xl mx-auto px-6">
+
+    <!-- タイトル -->
+    <section class="mb-12">
+      <h1 class="text-center text-4xl font-bold mb-4">宿一覧</h1>
+    </section>
+
+    <!-- 検索フォーム -->
+    <section class="border p-6 rounded-lg mb-10 bg-white shadow">
+      <h2 class="text-xl font-bold mb-4">検索</h2>
+
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <div>
+          <label class="block mb-2 text-sm font-bold">地域</label>
+          <select id="search-area" class="border rounded w-full px-3 py-2">
+            <option value="">指定なし</option>
+            <option value="東北">東北</option>
+            <option value="関東">関東</option>
+            <option value="中部">中部</option>
+            <option value="関西">関西</option>
+          </select>
+        </div>
+
+      </div>
+
+      <button id="search-btn" class="btn mt-6 px-6 py-3 bg-ppBrown text-white rounded font-bold">
+        この条件で探す
+      </button>
+    </section>
+
+    <!-- 並び替え -->
+    <div class="flex gap-4 mb-8 text-sm">
+      <button class="btn px-4 py-2 border rounded sort-btn" data-sort="price-asc">安い順</button>
+      <button class="btn px-4 py-2 border rounded sort-btn" data-sort="price-desc">高い順</button>
+      <button class="btn px-4 py-2 border rounded sort-btn" data-sort="rating-desc">評価順</button>
+    </div>
+
+    <!-- 宿一覧 -->
+    <div id="innList" class="space-y-12"></div>
+
+  </main>
+
+  <footer class="text-center py-10 text-gray-500 text-sm">© 2026 湯らりと</footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="../js/main.js"></script>
+
+</body>
+</html>

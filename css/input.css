@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* Tailwind v4 のテーマ設定（湯らりと専用） */
+@theme {
+  /* 和風ブラウン */
+  --color-ppBrown: #8a5a44;
+
+  /* ベースフォント */
+  --font-base: "Noto Sans JP", sans-serif;
+}
+
+/* スクロールバーを常に表示 */
+html {
+  overflow-y: scroll;
+}
+
+/* 共通ボタンスタイル */
+.btn {
+  @apply inline-block px-5 py-3 font-bold rounded cursor-pointer
+         transition-all duration-300 ease-out
+         hover:-translate-y-0.5 hover:shadow-lg
+         active:translate-y-0 active:shadow-md;
+}

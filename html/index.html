@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>湯らりと | 温泉宿紹介サイト</title>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="../css/output.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="font-serif bg-white text-gray-900">
+  <header class="fixed top-0 left-0 w-full z-50 bg-white/80 backdrop-blur">
+    <nav class="max-w-5xl mx-auto flex items-center justify-between px-6 py-4">
+      <!-- ロゴ -->
+      <a href="./index.html" class="btn text-2xl font-bold tracking-wide whitespace-nowrap">湯らりと</a>
+      <!-- ハンバーガー -->
+      <button id="menuBtn" class="md:hidden text-3xl">
+        ☰
+      </button>
+      <!-- メニュー -->
+      <div class="hidden md:flex gap-3 text-base whitespace-nowrap">
+        <a href="./stay.html" class="btn hover:text-ppBrown">宿一覧</a>
+        <a href="./about.html" class="btn hover:text-ppBrown">サイトについて</a>
+      </div>
+    </nav>
+    <!-- スマホメニュー -->
+    <div id="menu" class="hidden md:hidden flex flex-col bg-white px-6 py-4 border-t">
+      <a href="./stay.html" class="py-2 text-lg">宿一覧</a>
+      <a href="./about.html" class="py-2 text-lg">サイトについて</a>
+    </div>
+  </header>
+
+  <main class="pt-32">
+
+    <!-- Hero -->
+    <section class="relative mb-16">
+      <img src="../assets/images/hero.jpg" class="w-full h-[640px] md:h-[720px] object-cover">
+      <div class="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-white text-center px-6">
+        <h1 class="text-4xl md:text-5xl font-bold mb-6">
+          湯らりと、心ほどける旅へ。
+        </h1>
+        <p class="text-lg md:text-xl mb-8">
+          全国の温泉宿から、あなたにぴったりの宿を。
+        </p>
+        <a href="./stay.html" class="btn px-8 py-4 bg-white text-black font-bold rounded shadow-lg hover:bg-gray-100 text-lg md:text-xl">
+          宿を探す
+        </a>
+      </div>
+    </section>
+
+    <!-- おすすめの宿 -->
+    <section class="relative w-full h-[640px] md:h-[720px] overflow-hidden">
+      <div id="heroSlider" class="flex flex-nowrap transition-transform duration-700 ease-in-out h-full w-[300vw]">
+        <!-- スライド1 -->
+        <a href="./reserve.html" class="block w-screen h-full relative">
+          <img src="../assets/images/plan1.jpg" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-white px-10">
+            <h3 class="text-3xl font-bold mb-2">季節の料理が楽しめる宿</h3>
+            <p class="text-lg">湯らりと味わう、季節のごちそう。</p>
+          </div>
+        </a>
+        <!-- スライド2 -->
+        <a href="./reserve.html" class="block w-screen h-full relative">
+          <img src="../assets/images/plan2.jpg" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-white px-10">
+            <h3 class="text-3xl font-bold mb-2">景色が美しい宿</h3>
+            <p class="text-lg">湯らりと、景色にとける時間。</p>
+          </div>
+        </a>
+        <!-- スライド3 -->
+        <a href="./reserve.html" class="block w-screen h-full relative">
+          <img src="../assets/images/plan3.jpg" class="w-full h-full object-cover">
+          <div class="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-white px-10">
+            <h3 class="text-3xl font-bold mb-2">露天風呂付き客室の宿</h3>
+            <p class="text-lg">湯らりと、専用露天にほどける。</p>
+          </div>
+        </a>
+      </div>
+      <!-- 左右ボタン -->
+      <button id="prevBtn" class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/70 p-6 text-3xl rounded-full shadow cursor-pointer">‹</button>
+      <button id="nextBtn" class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/70 p-6 text-3xl rounded-full shadow cursor-pointer">›</button>
+    </section>
+
+    <!-- 温泉旅の魅力 -->
+    <section class="max-w-5xl mx-auto px-6 py-12">
+      <h2 class="text-3xl font-bold mb-6">温泉旅の魅力</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <img src="../assets/images/onsen.jpg" class="w-full h-64 object-cover rounded-lg">
+        <p class="text-gray-700 leading-relaxed">
+          湯らりとは、全国の温泉宿を紹介するサイトです。
+          心をほどく湯、四季の景色、料理の香り。
+          それぞれの宿が持つ魅力を、丁寧にお届けします。
+        </p>
+      </div>
+    </section>
+
+    <!-- 温泉旅のメリット -->
+    <section class="max-w-5xl mx-auto px-6 py-12">
+      <h2 class="text-3xl font-bold mb-6">温泉旅のメリット</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- メリット1 -->
+        <div class="border rounded-lg shadow-sm bg-white overflow-hidden">
+          <img src="../assets/images/benefit1.jpg" class="w-full h-40 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">心身のリラックス</h3>
+            <p class="text-gray-700 leading-relaxed">
+              温泉の湯に浸かることで、日々の疲れがほどけていきます。
+              心と体を整える旅に。
+            </p>
+          </div>
+        </div>
+        <!-- メリット2 -->
+        <div class="border rounded-lg shadow-sm bg-white overflow-hidden">
+          <img src="../assets/images/benefit2.jpg" class="w-full h-40 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">四季の自然を楽しむ</h3>
+            <p class="text-gray-700 leading-relaxed">
+              春の新緑、夏の涼風、秋の紅葉、冬の雪景色。
+              温泉旅は季節の美しさを感じられます。
+            </p>
+          </div>
+        </div>
+        <!-- メリット3 -->
+        <div class="border rounded-lg shadow-sm bg-white overflow-hidden">
+          <img src="../assets/images/benefit3.jpg" class="w-full h-40 object-cover">
+          <div class="p-6">
+            <h3 class="text-xl font-bold mb-2">地域の料理を味わう</h3>
+            <p class="text-gray-700 leading-relaxed">
+              その土地ならではの食材や料理を楽しめるのも魅力。
+              旅の思い出を彩ります。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 宿一覧 -->
+    <section class="text-center py-12">
+      <a href="./stay.html" class="btn px-6 py-3 bg-ppBrown text-white font-bold rounded shadow hover:bg-ppBrown/90">
+        すべての宿を見る
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="text-center py-10 text-gray-500 text-sm">© 2026 湯らりと</footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="../js/main.js"></script>
+
+</body>
+</html>
